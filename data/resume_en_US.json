@@ -47,6 +47,7 @@
       "position": "Backend Developer focused on Data (Python, FastAPI)",
       "location": "Maracanaú, CE",
       "startDate": "2025-07",
+      "endDate": "2025-09",
       "summary": "Contributed to the development of an analytics platform that turns social-media data into intelligence and decision support.",
       "highlights": [
         "Architected ETL pipelines, unifying ingestion and processing for data from 3 social networks in a single analytical base.",
