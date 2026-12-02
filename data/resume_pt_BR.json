@@ -31,15 +31,15 @@
   "work": [
     {
       "name": "Laboratório de Telemática, Acessibilidade e Projetos Educacionais (LTAP)",
-      "position": "Desenvolvedor Full Stack (Node.js, React, Elysia)",
+      "position": "Desenvolvedor Full Stack (TypeScript, Bun, Elysia, React)",
       "location": "Maracanaú, CE",
       "startDate": "2026-05",
-      "summary": "Atuei no desenvolvimento de um PaaS institucional que centraliza a gestão de projetos, ambientes e deploys, integrado ao GitHub e ao Coolify.",
+      "summary": "Atuo em engenharia de plataforma e DevOps no desenvolvimento de um PaaS institucional que automatiza provisionamento e deploy de aplicações e bancos de dados em MicroVMs, integrado ao GitHub e ao Coolify.",
       "highlights": [
-        "Arquiteturei o PaaS institucional em TypeScript, Bun, Elysia e React, estabelecendo fronteiras entre gestão, infraestrutura e publicação.",
-        "Modelei o ciclo de vida de 3 ambientes, desenvolvimento, homologação e produção, com herança de configurações em Prisma e PostgreSQL.",
-        "Integrei GitHub e Coolify, incorporando provisionamento de aplicações e bancos de dados e deploys ao fluxo de gestão de projetos.",
-        "Estabeleci controles de acesso por projeto, incluindo autenticação, autorização, convites e rastreabilidade, para dar governança às operações da plataforma."
+        "Estruturei a camada de plataforma em TypeScript, Bun, Elysia e React, conectando a gestão de projetos e ambientes às operações de infraestrutura.",
+        "Automatizei o provisionamento e o deploy de aplicações e bancos de dados em MicroVMs, integrando GitHub e Coolify ao fluxo da plataforma.",
+        "Modelei o ciclo de vida de três ambientes: desenvolvimento, homologação e produção, com herança de configurações em Prisma e PostgreSQL.",
+        "Implementei controle de acesso por projeto, autenticação, autorização e convites para dar governança às operações da plataforma."
       ]
     },
     {
@@ -47,13 +47,13 @@
       "position": "Desenvolvedor Backend com foco em Dados (Python, FastAPI)",
       "location": "Maracanaú, CE",
       "startDate": "2025-07",
-      "endDate": "2025-09",
-      "summary": "Atuei no desenvolvimento de uma plataforma analítica para transformar dados de redes sociais em inteligência e suporte à decisão.",
+      "endDate": "2026-09",
+      "summary": "Atuei no backend de uma plataforma de inteligência para redes sociais, construindo fluxos que transformam publicações de diferentes fontes em dados estruturados para classificação e análise.",
       "highlights": [
-        "Arquiteturei pipelines ETL, unificando a ingestão e o processamento de dados de 3 redes sociais em uma base analítica única.",
-        "Projetei uma plataforma orientada a eventos com Kafka, desacoplando os serviços do fluxo de dados.",
-        "Automatizei classificação de conteúdo e predição de viralização, escalando a priorização analítica além da triagem manual.",
-        "Converti milhares de registros por ciclo em dashboards, consultas e KPIs acionáveis para 2 equipes multidisciplinares."
+        "Implementei integrações e rotinas de ingestão para coletar e sincronizar publicações de Instagram, LinkedIn, Facebook e feeds RSS.",
+        "Tratei identidade e deduplicação de posts e enriqueci registros com dados de classificação, tópicos e mídia para manter a base consistente para análise.",
+        "Integrei eventos de coleta e classificação via Kafka, com publicação idempotente e tratamento de falhas para evitar eventos duplicados.",
+        "Contribuí para build e deploy dos serviços com Docker Compose, GitHub Actions e imagens no GHCR, em ambientes de desenvolvimento, homologação e produção."
       ]
     },
     {

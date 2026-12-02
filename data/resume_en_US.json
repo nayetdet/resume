@@ -31,15 +31,15 @@
   "work": [
     {
       "name": "Laboratory of Telematics, Accessibility and Educational Projects (LTAP)",
-      "position": "Full Stack Developer (Node.js, React, Elysia)",
+      "position": "Full Stack Developer (TypeScript, Bun, Elysia, React)",
       "location": "Maracanaú, CE",
       "startDate": "2026-05",
-      "summary": "Contributed to the development of an institutional PaaS that centralizes project, environment, and deployment management, integrated with GitHub and Coolify.",
+      "summary": "Working on platform engineering and DevOps for an institutional PaaS that automates application and database provisioning and deployment on MicroVMs, integrated with GitHub and Coolify.",
       "highlights": [
-        "Architected the institutional PaaS with TypeScript, Bun, Elysia, and React, establishing boundaries across management, infrastructure, and publication.",
-        "Modeled lifecycles for 3 environments, development, staging, and production, with configuration inheritance in Prisma and PostgreSQL.",
-        "Integrated GitHub and Coolify, incorporating application and database provisioning and deployments into the project-management workflow.",
-        "Established project-level access controls, including authentication, authorization, invitations, and operational traceability, to govern platform operations."
+        "Structured the platform layer with TypeScript, Bun, Elysia, and React, connecting project and environment management to infrastructure operations.",
+        "Automated application and database provisioning and deployment on MicroVMs, integrating GitHub and Coolify into the platform workflow.",
+        "Modeled lifecycles for three environments (development, staging, and production), with configuration inheritance in Prisma and PostgreSQL.",
+        "Implemented project-level access controls, authentication, authorization, and invitations to govern platform operations."
       ]
     },
     {
@@ -47,13 +47,13 @@
       "position": "Backend Developer focused on Data (Python, FastAPI)",
       "location": "Maracanaú, CE",
       "startDate": "2025-07",
-      "endDate": "2025-09",
-      "summary": "Contributed to the development of an analytics platform that turns social-media data into intelligence and decision support.",
+      "endDate": "2026-09",
+      "summary": "Worked on the backend of a social-media intelligence platform, building data flows that turn posts from multiple sources into structured data for classification and analysis.",
       "highlights": [
-        "Architected ETL pipelines, unifying ingestion and processing for data from 3 social networks in a single analytical base.",
-        "Designed an event-driven Kafka platform, decoupling the services in the data flow.",
-        "Automated content classification and virality prediction, scaling analytical prioritization beyond manual triage.",
-        "Converted thousands of records per cycle into actionable dashboards, queries, and KPIs for 2 multidisciplinary teams."
+        "Implemented integrations and ingestion routines to collect and synchronize posts from Instagram, LinkedIn, Facebook, and RSS feeds.",
+        "Handled post identity and deduplication, enriching records with classification, topic, and media data to keep the analytical dataset consistent.",
+        "Integrated collection and classification events through Kafka, with idempotent publishing and failure handling to prevent duplicate events.",
+        "Contributed to service builds and deployments with Docker Compose, GitHub Actions, and GHCR images across development, staging, and production environments."
       ]
     },
     {
